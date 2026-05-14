@@ -1,0 +1,9 @@
+[package]
+name = "char_counter_pro"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.27.2" # バージョンは環境に合わせて調整してください
+chrono = "0.4"
+rfd = "0.14" # ファイル選択ダイアログ用
